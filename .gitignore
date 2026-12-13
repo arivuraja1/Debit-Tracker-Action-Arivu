@@ -1,0 +1,13 @@
+node_modules/
+lib/
+lib-commonjs/
+lib-dts/
+dist/
+temp/
+release/
+solution/
+jest-output/
+*.log
+.DS_Store
+.heft/
+sharepoint/

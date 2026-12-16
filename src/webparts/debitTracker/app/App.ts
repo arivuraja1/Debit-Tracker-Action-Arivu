@@ -235,7 +235,7 @@ export class DebitApp {
       <h3>${e?.id ? 'Edit transaction' : 'Add a debit'}</h3>
       <label>Date<input type="date" name="date" required value="${esc(e?.date || isoDate(new Date()))}"></label>
       <label class="w2">Description<input name="title" required maxlength="255" value="${esc(e?.title || '')}" placeholder="e.g. Carrefour groceries"></label>
-      <label>Amount<input type="number" name="amount" required min="0.01" step="0.01" value="${e ? e.amount : ''}"></label>
+      <label>Amount<input type="number" inputmode="decimal" name="amount" required min="0.01" step="0.01" value="${e ? e.amount : ''}"></label>
       <label>Category<select name="category">${CATEGORIES.map((c) => opt(c, e?.category || 'Food & groceries')).join('')}</select></label>
       <label>Paid by<select name="method">${METHODS.map((m) => opt(m, e?.method || 'Debit card')).join('')}</select></label>
       <div class="dtk-form-btns"><button class="dtk-btn dtk-primary" type="submit">${e?.id ? 'Save' : 'Add'}</button>${e ? '<button class="dtk-btn" type="button" data-action="cancel-txn">Cancel</button>' : ''}</div>
@@ -270,10 +270,10 @@ export class DebitApp {
       <h3>${e?.id ? 'Edit debt' : 'Add a debt'}</h3>
       <label class="w2">Name<input name="title" required maxlength="255" value="${esc(e?.title || '')}" placeholder="e.g. Credit card, Personal loan, Car loan"></label>
       <label>Lender<input name="lender" maxlength="255" value="${esc(e?.lender || '')}" placeholder="Bank"></label>
-      <label>Balance owed<input type="number" name="balance" required min="0" step="0.01" value="${e ? e.balance : ''}"></label>
-      <label>Interest rate (% a year)<input type="number" name="apr" required min="0" max="200" step="0.01" value="${e ? e.apr : ''}"></label>
-      <label>Monthly payment<input type="number" name="payment" required min="0" step="0.01" value="${e ? e.payment : ''}"></label>
-      <label>Due day of month<input type="number" name="dueDay" min="0" max="31" value="${e?.dueDay || ''}" placeholder="1–31"></label>
+      <label>Balance owed<input type="number" inputmode="decimal" name="balance" required min="0" step="0.01" value="${e ? e.balance : ''}"></label>
+      <label>Interest rate (% a year)<input type="number" inputmode="decimal" name="apr" required min="0" max="200" step="0.01" value="${e ? e.apr : ''}"></label>
+      <label>Monthly payment<input type="number" inputmode="decimal" name="payment" required min="0" step="0.01" value="${e ? e.payment : ''}"></label>
+      <label>Due day of month<input type="number" inputmode="numeric" name="dueDay" min="0" max="31" value="${e?.dueDay || ''}" placeholder="1–31"></label>
       <div class="dtk-form-btns"><button class="dtk-btn dtk-primary" type="submit">${e?.id ? 'Save' : 'Add'}</button>${e ? '<button class="dtk-btn" type="button" data-action="cancel-debt">Cancel</button>' : ''}</div>
       <p class="dtk-muted dtk-small w-all">Update the balance from your statement every month so the forecast stays right. A debt with balance 0 counts as paid off.</p>
     </form>`;
@@ -296,9 +296,9 @@ export class DebitApp {
     return `<form class="dtk-card dtk-form" data-form="settings">
       <h3>Settings</h3>
       <label>Currency<input name="currency" maxlength="5" required value="${esc(s.currency)}"></label>
-      <label>Monthly income (take-home)<input type="number" name="income" min="0" step="0.01" value="${s.income || ''}"></label>
-      <label>Monthly spending budget<input type="number" name="budget" min="0" step="0.01" value="${s.budget || ''}"><span class="dtk-muted dtk-small">without debt payments</span></label>
-      <label>Extra towards debts each month<input type="number" name="extra" min="0" step="0.01" value="${s.extra || ''}"></label>
+      <label>Monthly income (take-home)<input type="number" inputmode="decimal" name="income" min="0" step="0.01" value="${s.income || ''}"></label>
+      <label>Monthly spending budget<input type="number" inputmode="decimal" name="budget" min="0" step="0.01" value="${s.budget || ''}"><span class="dtk-muted dtk-small">without debt payments</span></label>
+      <label>Extra towards debts each month<input type="number" inputmode="decimal" name="extra" min="0" step="0.01" value="${s.extra || ''}"></label>
       <label class="w2">Payoff strategy<select name="strategy">
         ${opt('avalanche', s.strategy, 'Avalanche: highest interest first (saves the most)')}
         ${opt('snowball', s.strategy, 'Snowball: smallest balance first (quick wins)')}

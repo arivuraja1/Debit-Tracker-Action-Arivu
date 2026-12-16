@@ -83,5 +83,5 @@ export const CSS = `
 .dtk-link{border:0;background:none;color:var(--accent);cursor:pointer;font:inherit;padding:0}
 .dtk-link.danger{color:var(--bad)}
 .dtk-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}.dtk-row h3{margin:0}
-@media (max-width:640px){.dtk-grid{grid-template-columns:1fr}.dtk-cat{grid-template-columns:100px 1fr 90px}.dtk-form .w2{grid-column:1/-1}.dtk-table{font-size:12px}}
+@media (max-width:640px){.dtk-form input,.dtk-form select,.dtk-row select{font-size:16px}.dtk-tab{padding:10px 12px}.dtk-grid{grid-template-columns:1fr}.dtk-cat{grid-template-columns:100px 1fr 90px}.dtk-form .w2{grid-column:1/-1}.dtk-table{font-size:12px}}
 `;

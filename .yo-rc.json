@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "debit-tracker-sharepoint",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "none",
+    "componentName": "Debit Tracker",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.23.5",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "debit-tracker-sharepoint",
+    "libraryId": "51a9ea92-5830-43d8-828a-f32e4fc776e8",
+    "solutionShortDescription": "Debit Tracker"
+  }
+}

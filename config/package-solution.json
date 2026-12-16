@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Debit Tracker",
+    "id": "51a9ea92-5830-43d8-828a-f32e4fc776e8",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "Arivu",
+      "websiteUrl": "https://github.com/arivuraja1/Debit-Tracker-Action-Arivu",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Debit Tracker for SharePoint"
+      },
+      "longDescription": {
+        "default": "Adds the \"Debit Tracker\" web part: monitor your spending and debts, forecast the month and your debt-free date, and follow an action plan. Data is kept in SharePoint lists on your site."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Debit Tracker web part",
+        "description": "Adds the Debit Tracker web part.",
+        "id": "6a923aa0-f80b-4836-afa9-6df7c5729488",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/debit-tracker-sharepoint.sppkg"
+  }
+}

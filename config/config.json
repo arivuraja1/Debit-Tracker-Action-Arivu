@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "debit-tracker-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/debitTracker/DebitTrackerWebPart.js",
+          "manifest": "./src/webparts/debitTracker/DebitTrackerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DebitTrackerWebPartStrings": "lib/webparts/debitTracker/loc/{locale}.js"
+  }
+}
